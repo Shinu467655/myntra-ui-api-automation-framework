@@ -1,0 +1,16 @@
+{
+  "name": "mproject",
+  "version": "1.0.0",
+  "description": "This project demonstrates UI and API automation testing of Myntra using Playwright and JavaScript.",
+  "main": "playwright.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
